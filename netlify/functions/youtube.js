@@ -10,7 +10,7 @@
 //    Value: your actual YouTube Data API v3 key
 // ============================================================
 
-const CHANNEL_ID = 'UCCSwRFJp8wdnHFMi6sCfP2g'; // Genius 7606
+const CHANNEL_ID = 'UCq-nf8qTzlxNpEILPQWrGdg'; // Genius 7606
 const BASE_URL   = 'https://www.googleapis.com/youtube/v3';
 
 exports.handler = async function (event) {
